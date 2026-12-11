@@ -1,10 +1,12 @@
 # Trabalho M3 — Sudoku
 
-Repositório destinado à entrega do trabalho de **Sudoku (M3)**, contendo o arquivo compactado do projeto e os vídeos da apresentação.
+Repositório destinado à entrega do trabalho de **Sudoku (M3)**, contendo o código-fonte do projeto e os vídeos da apresentação.
 
-## Arquivo do Projeto
+## Arquivos do Projeto
 
-- [Sudoku.zip](./Sudoku.zip)
+- [`sudoku.cpp`](./sudoku.cpp) — código-fonte em C++ do jogo Sudoku
+- [`sudoku.exe`](./sudoku.exe) — executável compilado para Windows
+- [`.vscode/`](./.vscode) — configurações de build e debug do VS Code
 
 ## Apresentação em Vídeo
 
